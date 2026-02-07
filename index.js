@@ -48,7 +48,7 @@ class Ruuvitag {
         .getCharacteristic(Characteristic.CurrentRelativeHumidity)
         .setProps({ minValue: 0, maxValue: 100, minStep: 0.5 });
     }
-    this.batteryService = new Service.BatteryService(this.name);
+    this.batteryService = new Service.Battery(this.name);
     this.batteryService
       .getCharacteristic(Characteristic.ChargingState)
       .setValue(Characteristic.ChargingState.NOT_CHARGEABLE);
